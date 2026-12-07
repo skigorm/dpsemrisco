@@ -14,7 +14,6 @@ export const nav = [
   { label: 'Empresas', href: '/#empresas' },
   { label: 'Advocacia', href: '/#atuacao' },
   { label: 'Responsáveis', href: '/#responsaveis' },
-  { label: 'Sobre', href: '/#sobre' },
   { label: 'Notícias', href: '/noticias' },
   { label: 'Contato', href: '/#contato' },
 ] as const
