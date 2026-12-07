@@ -19,9 +19,9 @@ const archivo = Archivo({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: 'DP Sem Risco | Cálculos Trabalhistas',
+  title: 'DP Sem Risco + MA Contabilidade | Contabilidade e Cálculos Trabalhistas',
   description:
-    'DP Sem Risco — cálculos trabalhistas, liquidações, conferências e suporte técnico para escritórios de advocacia, com experiência prática em Departamento Pessoal.',
+    'DP Sem Risco e MA Contabilidade: contabilidade, rotinas fiscais, folha de pagamento e BPO financeiro para empresas, e cálculos trabalhistas e suporte técnico para escritórios de advocacia.',
   alternates: {
     canonical: '/',
   },
@@ -34,23 +34,23 @@ export const metadata: Metadata = {
     locale: 'pt_BR',
     url: site.url,
     siteName: 'DP Sem Risco',
-    title: 'DP Sem Risco | Cálculos Trabalhistas',
+    title: 'DP Sem Risco + MA Contabilidade | Contabilidade e Cálculos Trabalhistas',
     description:
-      'Cálculos trabalhistas e suporte técnico para escritórios de advocacia.',
+      'Contabilidade e folha para empresas; cálculos trabalhistas e suporte técnico para a advocacia.',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'DP Sem Risco — cálculos trabalhistas e suporte técnico à advocacia',
+        alt: 'DP Sem Risco + MA Contabilidade',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'DP Sem Risco | Cálculos Trabalhistas',
+    title: 'DP Sem Risco + MA Contabilidade | Contabilidade e Cálculos Trabalhistas',
     description:
-      'Cálculos trabalhistas e suporte técnico para escritórios de advocacia.',
+      'Contabilidade e folha para empresas; cálculos trabalhistas e suporte técnico para a advocacia.',
     images: ['/og-image.jpg'],
   },
   icons: {

@@ -7,17 +7,17 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 md:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:py-24">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-orange-light">
-            Cálculos Trabalhistas &nbsp;|&nbsp; Suporte Técnico à Advocacia
+            Contabilidade &nbsp;|&nbsp; Folha de pagamento &nbsp;|&nbsp; Cálculos trabalhistas
           </p>
 
           <h1 className="mt-5 text-balance font-heading text-3xl font-bold leading-[1.15] text-white sm:text-4xl lg:text-[2.75rem]">
-            O cálculo feito por quem já rodou a folha que originou a verba.
+            Contabilidade clara, técnica e sem riscos desnecessários.
           </h1>
 
           <p className="mt-5 max-w-xl text-pretty text-base leading-relaxed text-white/80 sm:text-lg">
-            Cálculos trabalhistas, liquidações, conferências e análises
-            técnico-financeiras para escritórios de advocacia, com experiência
-            prática em rotinas de Departamento Pessoal e folha de pagamento.
+            Soluções integradas em contabilidade, rotinas fiscais, folha de
+            pagamento e gestão financeira para empresas, além de cálculos
+            trabalhistas e suporte técnico para escritórios de advocacia.
           </p>
 
           <ul className="mt-7 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-x-6">
@@ -31,7 +31,24 @@ export function Hero() {
             </li>
           </ul>
 
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <div className="mt-8 grid gap-3 sm:grid-cols-2">
+            <a
+              href="/#empresas"
+              className="rounded-lg border border-white/20 bg-white/[0.05] p-4 transition-colors hover:border-orange-light hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-orange-light">Sou empresa</span>
+              <span className="mt-1 block text-sm text-white/85">Contabilidade, fiscal, folha e BPO financeiro</span>
+            </a>
+            <a
+              href="/#atuacao"
+              className="rounded-lg border border-white/20 bg-white/[0.05] p-4 transition-colors hover:border-orange-light hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-orange-light">Sou escritório de advocacia</span>
+              <span className="mt-1 block text-sm text-white/85">Cálculos, liquidações e perícia trabalhista</span>
+            </a>
+          </div>
+
+          <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a
               href="/#contato"
               className="inline-flex items-center justify-center rounded-md bg-orange px-6 py-3 text-sm font-semibold text-navy-deep transition-colors hover:bg-orange-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"

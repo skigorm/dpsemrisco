@@ -1,6 +1,9 @@
 import { SiteHeader } from '@/components/site-header'
 import { Hero } from '@/components/hero'
 import { ExperienceBar } from '@/components/experience-bar'
+import { QuemSomos } from '@/components/quem-somos'
+import { Empresas } from '@/components/empresas'
+import { Responsaveis } from '@/components/responsaveis'
 import { Atuacao } from '@/components/atuacao'
 import { Documentos } from '@/components/documentos'
 import { Metodologia } from '@/components/metodologia'
@@ -19,10 +22,13 @@ export default function Page() {
       <main>
         <Hero />
         <ExperienceBar />
+        <QuemSomos />
+        <Empresas />
         <Atuacao />
         <Documentos />
         <Metodologia />
         <Diferenciais />
+        <Responsaveis />
         <Sobre />
         <Contato />
         <Faq />
