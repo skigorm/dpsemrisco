@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import { Phone, Mail, AtSign } from 'lucide-react'
-import { nav, site } from '@/lib/site'
+import { nav, parceiro, site } from '@/lib/site'
 
 export function SiteFooter() {
   return (
@@ -22,7 +22,7 @@ export function SiteFooter() {
               </span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/70">
-              Cálculos trabalhistas e suporte técnico à advocacia.
+              Em parceria com a {parceiro.nome}: contabilidade e folha para empresas; cálculos trabalhistas e suporte técnico à advocacia.
             </p>
           </div>
 
@@ -69,12 +69,15 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-12 space-y-3 border-t border-white/10 pt-8 text-sm text-white/55">
-          <p>Responsável: {site.owner}.</p>
+          <p>
+            Responsáveis técnicos: {site.owner} (CRA/DF nº 03-04438) e{' '}
+            {parceiro.responsavel} ({parceiro.crc}).
+          </p>
           <p>
             Este site tem caráter informativo. Cada demanda é analisada de acordo
             com suas particularidades e documentação disponível.
           </p>
-          <p>© 2026 DP Sem Risco. Todos os direitos reservados.</p>
+          <p>© 2026 DP Sem Risco e MA Contabilidade. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>

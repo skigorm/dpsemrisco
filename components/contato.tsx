@@ -1,19 +1,22 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { WhatsAppIcon } from '@/components/whatsapp-icon'
 import { site } from '@/lib/site'
+import { servicosEmpresas } from '@/lib/servicos-empresas'
 
-const perfilOptions = ['Advogado(a)/Escritório', 'Empresa', 'Parte', 'Outro']
+const perfilOptions = ['Empresa', 'Advogado(a)/Escritório', 'Parte', 'Outro']
 const servicoOptions = [
+  ...servicosEmpresas.map((s) => s.nome),
   'Memória de cálculo / liquidação',
   'Atualização de valores',
   'Conferência de cálculo',
   'Análise técnico-financeira / acordo',
-  'PJe-Calc e cálculos trabalhistas',
+  'Perícia contábil e trabalhista',
   'Não sei ainda',
 ]
 const faseOptions = [
+  'Não se aplica',
   'Conhecimento',
   'Liquidação',
   'Execução',
@@ -32,6 +35,12 @@ const errorClass = 'mt-1.5 text-xs text-orange-light'
 
 export function Contato() {
   const [errors, setErrors] = useState<Errors>({})
+
+  useEffect(() => {
+    const servico = new URLSearchParams(window.location.search).get('servico')
+    const select = document.getElementById('servico') as HTMLSelectElement | null
+    if (servico && select && servicoOptions.includes(servico)) select.value = servico
+  }, [])
 
   function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
@@ -67,14 +76,14 @@ export function Contato() {
     }
 
     const message = [
-      'Olá, Anderson. Vim pelo site da DP Sem Risco e gostaria de solicitar um orçamento.',
+      'Olá. Vim pelo site da DP Sem Risco e MA Contabilidade e gostaria de solicitar um orçamento.',
       '',
       `Nome: ${nome}`,
       `E-mail: ${email}`,
       `WhatsApp: ${whatsapp}`,
       `Perfil: ${perfil}`,
       `Tipo de serviço: ${servico}`,
-      `Fase do processo: ${fase}`,
+      ...(fase === 'Não se aplica' ? [] : [`Fase do processo: ${fase}`]),
       `Prazo: ${prazo || 'Não informado'}`,
       `Necessidade: ${necessidade}`,
     ].join('\n')
@@ -193,7 +202,7 @@ export function Contato() {
 
           <div>
             <label htmlFor="fase" className={labelClass}>
-              Fase do processo:
+              Fase do processo <span className="text-white/50">(somente para demandas judiciais)</span>
             </label>
             <select id="fase" name="fase" className={selectClass} defaultValue={faseOptions[0]}>
               {faseOptions.map((o) => (

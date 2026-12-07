@@ -5,6 +5,14 @@ import { ChevronDown } from 'lucide-react'
 
 const faqs = [
   {
+    q: 'Quais serviços são oferecidos para empresas?',
+    a: 'Planejamento tributário, escrituração fiscal, emissão de tributos, obrigações acessórias, balancetes e relatórios contábeis, controle patrimonial, folha de pagamento, BPO financeiro, declaração de Imposto de Renda e consultoria especializada.',
+  },
+  {
+    q: 'Quem responde tecnicamente pelos serviços?',
+    a: 'Os serviços contábeis são de responsabilidade do contador Marcos André de Sales Macedo Carneiro (CRC/DF nº 031363). Os cálculos trabalhistas e as rotinas de departamento pessoal são de responsabilidade de Anderson Luiz de Oliveira (CRA/DF nº 03-04438).',
+  },
+  {
     q: 'Qual é o prazo padrão?',
     a: 'O prazo padrão de entrega é de 5 dias úteis. O prazo aplicável à demanda deve ser definido conforme o escopo e as particularidades do trabalho.',
   },
@@ -26,7 +34,7 @@ const faqs = [
   },
   {
     q: 'Como entrar em contato?',
-    a: 'O contato pode ser feito pelo WhatsApp corporativo, e-mail ou Instagram.',
+    a: 'O contato pode ser feito pelo formulário deste site, pelo WhatsApp corporativo, e-mail ou Instagram.',
   },
 ]
 

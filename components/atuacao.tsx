@@ -35,8 +35,8 @@ const services = [
   },
   {
     icon: FileSpreadsheet,
-    title: 'PJe-Calc e cálculos trabalhistas',
-    text: 'Prática com PJe-Calc e experiência na elaboração e conferência de cálculos trabalhistas, com formação complementar em Perícia Trabalhista.',
+    title: 'Perícia contábil e trabalhista',
+    text: 'Análise técnica de documentos, apoio à formulação de quesitos e análise de laudos e impugnações, com prática em PJe-Calc. Atos privativos de contador são assinados pelo contador responsável.',
   },
 ]
 
@@ -49,7 +49,7 @@ export function Atuacao() {
             Atuação
           </p>
           <h2 className="mt-4 text-balance font-heading text-2xl font-bold leading-tight text-navy sm:text-3xl lg:text-4xl">
-            Cálculos e suporte técnico para a advocacia trabalhista
+            Para a advocacia: cálculos, perícia e suporte técnico
           </h2>
           <p className="mt-5 text-pretty text-base leading-relaxed text-graphite/80">
             A DP Sem Risco oferece apoio técnico em cálculos trabalhistas,

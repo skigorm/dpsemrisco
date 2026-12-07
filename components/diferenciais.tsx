@@ -1,4 +1,4 @@
-import { Layers, Building2, GraduationCap, Table2 } from 'lucide-react'
+import { Layers, Building2, GraduationCap, Table2, Handshake, Clock } from 'lucide-react'
 
 const blocks = [
   {
@@ -21,6 +21,16 @@ const blocks = [
     title: 'Organização e rastreabilidade',
     text: 'Utilização de Excel avançado, controles automatizados e planilhas estruturadas para organizar informações e demonstrativos.',
   },
+  {
+    icon: Handshake,
+    title: 'Atendimento integrado',
+    text: 'Contabilidade, folha, rotinas fiscais e cálculos trabalhistas conversam entre si, com um único ponto de contato.',
+  },
+  {
+    icon: Clock,
+    title: 'Prazos e comunicação',
+    text: 'Prazo padrão de 5 dias úteis para trabalhos de cálculo, com escopo definido previamente conforme a demanda.',
+  },
 ]
 
 export function Diferenciais() {
@@ -32,7 +42,7 @@ export function Diferenciais() {
             Diferencial
           </p>
           <h2 className="mt-4 text-balance font-heading text-2xl font-bold leading-tight text-white sm:text-3xl lg:text-4xl">
-            Experiência de Departamento Pessoal aplicada ao cálculo
+            Experiência de Departamento Pessoal e rigor contábil
           </h2>
         </div>
 
