@@ -38,7 +38,7 @@ const faqs = [
   },
 ]
 
-export function Faq() {
+export function Faq({ items = faqs }: { items?: typeof faqs }) {
   const [open, setOpen] = useState<number | null>(0)
 
   return (
@@ -54,7 +54,7 @@ export function Faq() {
         </div>
 
         <div className="mt-10 divide-y divide-line border-y border-line">
-          {faqs.map((item, i) => {
+          {items.map((item, i) => {
             const isOpen = open === i
             return (
               <div key={item.q}>

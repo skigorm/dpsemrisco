@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { Check } from 'lucide-react'
 import { servicosEmpresas } from '@/lib/servicos-empresas'
 
-export function Empresas() {
+export function Empresas({ base = '' }: { base?: string }) {
   const [active, setActive] = useState(0)
   const servico = servicosEmpresas[active]
 
@@ -93,7 +93,7 @@ export function Empresas() {
               ))}
             </ul>
             <a
-              href={`/?servico=${encodeURIComponent(servico.nome)}#contato`}
+              href={`${base || '/'}?servico=${encodeURIComponent(servico.nome)}#contato`}
               className="mt-8 inline-flex items-center justify-center rounded-md bg-orange px-6 py-3 text-sm font-semibold text-navy-deep transition-colors hover:bg-orange-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
             >
               Solicitar orçamento deste serviço

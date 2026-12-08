@@ -22,6 +22,8 @@ export const parceiro = {
   nome: 'MA Contabilidade',
   responsavel: 'Marcos André de Sales Macedo Carneiro',
   crc: 'CRC/DF nº 031363',
+  razaoSocial: 'Macedo Sales Contabilidade Ltda.',
+  cnpj: '66.547.130/0001-57',
 } as const
 
 export const responsaveis = [
@@ -47,4 +49,11 @@ export const responsaveis = [
       'Perícia contábil, em atuação própria do contador',
     ],
   },
+] as const
+
+export const navMa = [
+  { label: 'Quem somos', href: '/macontabilidade#quem-somos' },
+  { label: 'Serviços', href: '/macontabilidade#empresas' },
+  { label: 'Responsáveis', href: '/macontabilidade#responsaveis' },
+  { label: 'DP Sem Risco', href: '/' },
 ] as const
