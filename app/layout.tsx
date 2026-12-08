@@ -39,7 +39,7 @@ export const metadata: Metadata = {
       'Contabilidade e folha para empresas; cálculos trabalhistas e suporte técnico para a advocacia.',
     images: [
       {
-        url: '/og-image.jpg',
+        url: '/og-image-dp.jpg',
         width: 1200,
         height: 630,
         alt: 'DP Sem Risco + MA Contabilidade',
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     title: 'DP Sem Risco + MA Contabilidade | Contabilidade e Cálculos Trabalhistas',
     description:
       'Contabilidade e folha para empresas; cálculos trabalhistas e suporte técnico para a advocacia.',
-    images: ['/og-image.jpg'],
+    images: ['/og-image-dp.jpg'],
   },
   icons: {
     icon: [
