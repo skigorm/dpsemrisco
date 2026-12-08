@@ -10,6 +10,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
+      url: `${site.url}/macontabilidade`,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
       url: `${site.url}/noticias`,
       changeFrequency: 'weekly',
       priority: 0.8,
