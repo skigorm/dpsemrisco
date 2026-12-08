@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Check } from 'lucide-react'
+import { ArrowRight, Check } from 'lucide-react'
 import { servicosEmpresas } from '@/lib/servicos-empresas'
 
 export function Empresas({ base = '' }: { base?: string }) {
@@ -35,6 +35,15 @@ export function Empresas({ base = '' }: { base?: string }) {
             Contabilidade, rotinas fiscais, folha de pagamento e gestão
             financeira. Selecione um serviço para ver o que entregamos.
           </p>
+          {!base && (
+            <a
+              href="/macontabilidade"
+              className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-orange-light transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Conheça a MA Contabilidade
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+          )}
         </div>
 
         <div className="mt-12 grid gap-6 lg:grid-cols-[0.9fr_1.3fr]">

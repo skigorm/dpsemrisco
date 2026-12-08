@@ -26,9 +26,9 @@ export const metadata: Metadata = {
     siteName: 'MA Contabilidade',
     title,
     description,
-    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'MA Contabilidade em parceria com o DP Sem Risco' }],
+    images: [{ url: '/og-image-ma.jpg', width: 1200, height: 630, alt: 'MA Contabilidade em parceria com o DP Sem Risco' }],
   },
-  twitter: { card: 'summary_large_image', title, description, images: ['/og-image.jpg'] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/og-image-ma.jpg'] },
 }
 
 export default function Page() {

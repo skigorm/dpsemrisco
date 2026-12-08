@@ -55,7 +55,7 @@ export function SiteHeader({
         </a>
         )}
 
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Navegação principal">
+        <nav className="hidden items-center gap-6 whitespace-nowrap lg:flex xl:gap-8" aria-label="Navegação principal">
           {items.map((item) => (
             <a
               key={item.href}
@@ -76,7 +76,7 @@ export function SiteHeader({
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
-          className="inline-flex items-center justify-center rounded-md p-2 text-navy transition-colors hover:bg-ice focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy md:hidden"
+          className="inline-flex items-center justify-center rounded-md p-2 text-navy transition-colors hover:bg-ice focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy lg:hidden"
           aria-label={open ? 'Fechar menu' : 'Abrir menu'}
           aria-expanded={open}
           aria-controls="mobile-menu"
@@ -86,7 +86,7 @@ export function SiteHeader({
       </div>
 
       {open && (
-        <div id="mobile-menu" className="border-t border-line bg-background md:hidden">
+        <div id="mobile-menu" className="border-t border-line bg-background lg:hidden">
           <nav className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4" aria-label="Navegação mobile">
             {items.map((item) => (
               <a
