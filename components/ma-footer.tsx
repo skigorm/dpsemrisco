@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { Phone, Mail } from 'lucide-react'
 import { parceiro, site } from '@/lib/site'
 
@@ -7,9 +8,16 @@ export function MaFooter() {
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 md:grid-cols-2">
           <div>
-            <p className="font-heading text-lg font-bold leading-none text-white">
-              MA <span className="text-orange-light">Contabilidade</span>
-            </p>
+            <div className="inline-block rounded-lg bg-white px-4 py-3">
+              <Image
+                src="/logo-ma-contabilidade.png"
+                alt="Logo MA Contabilidade"
+                width={1000}
+                height={265}
+                loading="lazy"
+                className="h-9 w-auto"
+              />
+            </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
               Contabilidade, rotinas fiscais, folha de pagamento e BPO
               financeiro para empresas, em parceria com o DP Sem Risco.

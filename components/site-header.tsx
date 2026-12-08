@@ -30,15 +30,14 @@ export function SiteHeader({
       <div className="mx-auto flex h-[70px] max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         {variant === 'ma' ? (
           <a href="/macontabilidade" className="flex items-center gap-2.5" aria-label="MA Contabilidade — início">
-            <span
-              aria-hidden="true"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-navy font-heading text-base font-bold text-orange-light"
-            >
-              MA
-            </span>
-            <span className="font-heading text-lg font-bold leading-none tracking-tight text-navy">
-              MA <span className="text-orange-dark">Contabilidade</span>
-            </span>
+            <Image
+              src="/logo-ma-contabilidade.png"
+              alt="Logo MA Contabilidade"
+              width={1000}
+              height={265}
+              priority
+              className="h-10 w-auto sm:h-11"
+            />
           </a>
         ) : (
         <a href="/#hero" className="flex items-center gap-2.5" aria-label={`${site.brand} — início`}>
