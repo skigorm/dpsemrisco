@@ -1,11 +1,10 @@
-import Image from 'next/image'
 import { WhatsAppIcon } from '@/components/whatsapp-icon'
 
 export function Hero() {
   return (
     <section id="hero" className="relative overflow-hidden bg-navy-deep pt-[70px]">
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 md:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:py-24">
-        <div>
+      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-20 lg:py-24">
+        <div className="max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-orange-light">
             Contabilidade &nbsp;|&nbsp; Folha de pagamento &nbsp;|&nbsp; Cálculos trabalhistas
           </p>
@@ -14,7 +13,7 @@ export function Hero() {
             Contabilidade clara, técnica e sem riscos desnecessários.
           </h1>
 
-          <p className="mt-5 max-w-xl text-pretty text-base leading-relaxed text-white/80 sm:text-lg">
+          <p className="mt-5 max-w-2xl text-pretty text-base leading-relaxed text-white/80 sm:text-lg">
             Soluções integradas em contabilidade, rotinas fiscais, folha de
             pagamento e gestão financeira para empresas, além de cálculos
             trabalhistas e suporte técnico para escritórios de advocacia.
@@ -67,22 +66,6 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-md lg:max-w-[460px]">
-          <div
-            aria-hidden="true"
-            className="absolute -bottom-3 -right-3 h-full w-full rounded-[1.75rem] bg-orange/90"
-          />
-          <Image
-            src="/anderson-dp-sem-risco.png"
-            alt="Anderson Luiz de Oliveira, responsável pela DP Sem Risco, de blazer azul em um escritório, ao lado do painel com a marca DP Sem Risco"
-            width={912}
-            height={912}
-            priority
-            quality={95}
-            sizes="(min-width: 1024px) 460px, (min-width: 640px) 448px, calc(100vw - 2rem)"
-            className="relative aspect-square h-auto w-full rounded-[1.75rem] border border-white/10 object-cover shadow-2xl"
-          />
-        </div>
       </div>
     </section>
   )

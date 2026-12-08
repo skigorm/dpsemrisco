@@ -8,7 +8,6 @@ import { Atuacao } from '@/components/atuacao'
 import { Documentos } from '@/components/documentos'
 import { Metodologia } from '@/components/metodologia'
 import { Diferenciais } from '@/components/diferenciais'
-import { Sobre } from '@/components/sobre'
 import { Contato } from '@/components/contato'
 import { Faq } from '@/components/faq'
 import { CtaFinal } from '@/components/cta-final'
@@ -29,7 +28,6 @@ export default function Page() {
         <Metodologia />
         <Diferenciais />
         <Responsaveis />
-        <Sobre />
         <Contato />
         <Faq />
         <CtaFinal />
